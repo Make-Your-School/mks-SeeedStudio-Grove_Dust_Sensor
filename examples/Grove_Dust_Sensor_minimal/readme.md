@@ -8,5 +8,5 @@ Der Sensor schätzt, wie viel Staub in der Luft ist.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - alle 30s erscheinen drei Werte: Dauer der Low-Pulse, deren Anteil in % und die berechnete Konzentration

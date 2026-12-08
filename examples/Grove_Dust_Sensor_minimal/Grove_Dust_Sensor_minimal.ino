@@ -1,3 +1,5 @@
+// minimal Beispiel für den Staub Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
 int pin = 8;
 unsigned long duration;

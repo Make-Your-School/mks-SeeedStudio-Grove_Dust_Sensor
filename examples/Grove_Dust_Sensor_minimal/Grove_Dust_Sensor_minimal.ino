@@ -39,11 +39,12 @@ void loop() {
         // Konzentration berechnen (Kurve aus dem Datenblatt)
         float konzentration = 1.1 * pow(anteil, 3) - 3.8 * pow(anteil, 2) + 520 * anteil + 0.62;
 
-        Serial.print("LOW Zeit: ");
+        // Name:Wert, mit Komma getrennt - so versteht es auch der Serielle Plotter
+        Serial.print("LOW-Zeit_µs:");
         Serial.print(lowZeit);
-        Serial.print(" µs → Anteil: ");
+        Serial.print(",Anteil_%:");
         Serial.print(anteil);
-        Serial.print(" % → Konzentration: ");
+        Serial.print(",Konzentration:");
         Serial.println(konzentration);
 
         // beginne die nächste Messung

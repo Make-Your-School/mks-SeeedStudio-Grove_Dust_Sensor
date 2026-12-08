@@ -12,3 +12,8 @@ Der Sensor schätzt, wie viel Staub in der Luft ist.
 - öffne den Seriellen Monitor
 - stelle die Geschwindigkeit auf 115200 ein
 - alle 30s erscheinen drei Werte: wie lange das Signal LOW war, der Anteil in % und die berechnete Konzentration
+
+## Serieller Plotter
+
+Du kannst die Werte auch als Kurve ansehen: schließe den Seriellen Monitor und öffne in der
+Arduino IDE unter _Werkzeuge_ den _Seriellen Plotter_ (Geschwindigkeit 115200).

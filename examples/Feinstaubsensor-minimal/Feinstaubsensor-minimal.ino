@@ -21,7 +21,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Dust_Sensor_minimal.ino");
+    Serial.println("Feinstaubsensor-minimal.ino");
 
     pinMode(sensorPin, INPUT);
     // merke dir den Startzeitpunkt

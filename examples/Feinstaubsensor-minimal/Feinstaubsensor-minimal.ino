@@ -1,5 +1,6 @@
 // minimal Beispiel für den Staub Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Dust_Sensor
 
 // Pin, an dem der Sensor angeschlossen ist
 const int sensorPin = 8;
